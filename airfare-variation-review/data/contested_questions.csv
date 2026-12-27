@@ -1,0 +1,7 @@
+question,evidence_for,evidence_against_or_qualifying,what_explains_the_difference
+Do fares rise as departure approaches?,Szopiński & Nowacki (2015); Chellappa et al. (2011),Curve flattens or changes shape: Alfaro Navarro et al. (2015); Varella et al. (2017),Demand conditions (recession) and competition (LCC entry) change the fare curve
+Does the day of purchase matter?,Puller & Taylor (2012): 5% lower at weekends (transacted),"Mantin & Koo (2010): no change in mean, only dispersion (posted)",Posted vs. transacted fares; controls for restrictions and load factors
+Does competition widen dispersion?,"Borenstein & Rose (1994): yes (cross-section, 1986)","Gerardi & Shapiro (2009); Bachis & Piga (2011): no, it narrows it",Omitted-variable bias in cross-section; panel data; LCC era
+Does selling online remove dispersion?,Expected from low search costs,Clemons et al. (2002); Klein et al. (2004); Bachis & Piga (2011): dispersion persists,"Product differentiation, distribution systems, deliberate airline strategy"
+Do algorithms drive fare changes?,RM models: Brumelle & McGill (1993); Gallego et al. (2009); Cao et al. (2020),Klein et al. (2004): yield management had minor effects in observed searches,Models show capability; few studies observe real systems in operation
+Do airlines personalise prices?,Public concern; group-based discrimination is documented,Azzolina et al. (2021): no evidence of device-based pricing,"Short study, three airlines; individual profiling largely untested"

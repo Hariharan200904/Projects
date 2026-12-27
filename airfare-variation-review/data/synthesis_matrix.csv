@@ -1,0 +1,21 @@
+source,seminal,price_data,booking_timing,day_and_season,seat_availability,competition,online_channels,economic_shocks,revenue_management,ai_prediction,personalisation,doi
+Abdella et al. (2018),no,review,0,0,0,0,0,0,0,1,0,https://doi.org/10.1109/INNOVATIONS.2018.8606022
+Alfaro Navarro et al. (2015),no,posted,1,0,0,0,1,1,0,0,0,https://doi.org/10.1016/j.jairtraman.2015.04.004
+Azzolina et al. (2021),no,posted,0,0,0,0,1,0,0,0,1,https://doi.org/10.3390/jtaer16060126
+Bachis & Piga (2011),no,posted,0,0,0,1,1,0,0,0,0,https://doi.org/10.1016/j.ijindorg.2011.02.006
+Borenstein & Rose (1994),yes,transacted,0,0,0,1,0,0,0,0,0,
+Brumelle & McGill (1993),yes,model,0,0,1,0,0,0,1,0,0,https://doi.org/10.1287/opre.41.1.127
+Cao et al. (2020),no,simulated,0,0,0,0,0,0,1,1,0,https://doi.org/10.1007/978-3-030-55130-8_43
+Chellappa et al. (2011),no,posted + transacted,1,0,0,1,1,0,0,0,0,https://doi.org/10.1287/isre.1090.0264
+Clemons et al. (2002),yes,posted,0,0,0,0,1,0,0,0,0,
+Gallego et al. (2009),no,model,0,0,1,0,0,0,1,0,0,https://doi.org/10.1057/rpm.2008.53
+Gerardi & Shapiro (2009),no,transacted,0,0,0,1,0,1,0,0,0,https://doi.org/10.1086/597328
+Groves & Gini (2015),no,posted,1,0,0,0,0,0,0,1,0,https://doi.org/10.1145/2733384
+Kim & Singal (1993),no,transacted,0,0,0,1,0,0,0,0,0,
+Klein et al. (2004),no,posted,0,0,0,0,1,0,1,0,0,https://doi.org/10.1300/J073v17n02_03
+Mantin & Koo (2010),no,posted,0,1,0,0,0,0,0,0,0,https://doi.org/10.1016/j.jairtraman.2009.07.002
+Mantin & Rubin (2016),no,transacted,1,0,0,0,0,0,0,1,0,https://doi.org/10.1287/mksc.2015.0965
+Puller & Taylor (2012),no,transacted,0,1,1,0,0,0,1,0,0,https://doi.org/10.1016/j.jebo.2012.09.022
+Szopiński & Nowacki (2015),no,posted,1,0,0,0,1,0,0,0,0,https://doi.org/10.5709/ce.1897-9254.174
+Varella et al. (2017),no,posted,1,0,0,1,0,0,1,0,0,https://doi.org/10.1016/j.tre.2016.12.010
+Xu & Cao (2017),no,posted,1,0,0,0,0,0,0,1,0,https://doi.org/10.1109/BigData.2017.8258068
